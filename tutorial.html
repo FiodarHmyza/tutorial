@@ -126,8 +126,8 @@
 <body>
 <h1 lang="en">Programming language learning tutorial</h1>
 <h1 lang="ru" class="hidden">Изучение языка программирования</h1>
-<h5 lang="en">Version: 0.0.1</h5>
-<h5 lang="ru" class="hidden">Версия: 0.0.1</h5>
+<h5 lang="en">Version: 0.0.2</h5>
+<h5 lang="ru" class="hidden">Версия: 0.0.2</h5>
 
 <nav aria-label="Language selection" class="javascript-required hidden">
     <button onclick="setLanguage(LANGUAGES.ENGLISH)">English</button>
@@ -136,13 +136,24 @@
 
 <nav lang="en" aria-label="Table of Contents">
     <h3>Table of Contents</h3>
-    <ul>
-        <li><a href="#introduction">Introduction</a></li>
-        <li><a href="#choose-project">Choose a project</a></li>
-        <li><a href="#choose-programming-language">Choose a programming language</a></li>
-        <li><a href="#choose-issue-tracking-system">Choose an issue tracking system</a></li>
-        <li><a href="#choose-version-control">Choose a version control system</a></li>
-    </ul>
+    <ol type="I">
+        <li>
+            Start
+            <ul>
+                <li><a href="#introduction">Introduction</a></li>
+                <li><a href="#choose-project">Choose a project</a></li>
+                <li><a href="#choose-programming-language">Choose a programming language</a></li>
+                <li><a href="#choose-issue-tracking-system">Choose an issue tracking system</a></li>
+                <li><a href="#choose-version-control">Choose a version control system</a></li>
+            </ul>
+        </li>
+        <li>
+            CLI application
+            <ol>
+                <li><a href="#compile-and-run-code">Compile & run code</a></li>
+            </ol>
+        </li>
+    </ol>
 </nav>
 <nav lang="ru" aria-label="Содержание" class="hidden">
     <h3>Содержание</h3>
@@ -274,6 +285,16 @@
             Если есть кто-либо, кто готов проверять код, тогда делай запросы на слияние.
             Потому объедини новую функцию или исправление в свою ветку разработки.
             Помни об использовании тегов для обозначения версий и других полезных метаданных для коммитов.
+        </p>
+    </article>
+</section>
+<section id="compile-and-run-code">
+    <article lang="en">
+        <h3>Compile & run code</h3>
+        <p>
+            Create source code files with major application logic.
+            Follow code best practices, separate source code base into several files.
+            Compile source files and run application.
         </p>
     </article>
 </section>
