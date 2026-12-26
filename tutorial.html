@@ -126,8 +126,8 @@
 <body>
 <h1 lang="en">Programming language learning tutorial</h1>
 <h1 lang="ru" class="hidden">Изучение языка программирования</h1>
-<h5 lang="en">Version: 0.0.2</h5>
-<h5 lang="ru" class="hidden">Версия: 0.0.2</h5>
+<h5 lang="en">Version: 0.0.3</h5>
+<h5 lang="ru" class="hidden">Версия: 0.0.3</h5>
 
 <nav aria-label="Language selection" class="javascript-required hidden">
     <button onclick="setLanguage(LANGUAGES.ENGLISH)">English</button>
@@ -151,6 +151,7 @@
             CLI application
             <ol>
                 <li><a href="#compile-and-run-code">Compile & run code</a></li>
+                <li><a href="#manage-dependencies">Manage dependencies</a></li>
             </ol>
         </li>
     </ol>
@@ -205,7 +206,8 @@
             Abstract application without specific functionality.
         </p>
         <p data-project="html-extractor" class="hidden">
-            Application for extracting resources (including language-specific and project-specific tags) from HTML files.
+            Application for extracting resources (including language-specific and project-specific tags) from HTML
+            files.
             The main purpose of the application is to split this big HTML file into smaller pieces.
         </p>
     </article>
@@ -298,6 +300,23 @@
             Write tests that cover major functionality.
             Compile source files and run application.
             Write README that describes how to compile and run application.
+        </p>
+    </article>
+</section>
+<section id="manage-dependencies">
+    <article lang="en">
+        <h3>Manage dependencies</h3>
+        <p>
+            Use build system to manage dependencies.
+            Migrate some modules to external libraries, for example:
+        </p>
+        <ul>
+            <li>Standard output → logger library.</li>
+            <li>CLI arguments parser.</li>
+            <li>Test framework.</li>
+        </ul>
+        <p>
+            In the future, try to use third-party libraries so you have to write less code.
         </p>
     </article>
 </section>
